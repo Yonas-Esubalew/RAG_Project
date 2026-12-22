@@ -65,7 +65,38 @@ def recursive_splitter():
         print(f"\nChunk {i + 1}:")
         print(chunk)
 
-
 if __name__ == "__main__":
     print("Demonstrating Recursive Character Text Splitter:")
     recursive_splitter()
+
+
+
+def overlap_importance():
+    text = "This is a sample text that will be used to demonstrate the functionality of the text splitter." * 10  # Repeat the text to make it longer
+
+    no_overlap = RecursiveCharacterTextSplitter(
+        chunk_size=50,
+        chunk_overlap=0,
+        separators=["\n\n", "\n", " ", ""], 
+    )
+    chunks_no_overlap = no_overlap.split_text(text)
+
+    with_overlap = RecursiveCharacterTextSplitter(
+        chunk_size=50,
+        chunk_overlap=20,
+        separators=["\n\n", "\n", " ", ""], 
+    )
+    chunks_with_overlap = with_overlap.split_text(text)
+
+    print("Chunks without overlap:")
+    for i, chunk in enumerate(chunks_no_overlap):
+        print(f"Chunk {i + 1}: {chunk}")
+
+    print("\nChunks with overlap:")
+    for i, chunk in enumerate(chunks_with_overlap):
+        print(f"Chunk {i + 1}: {chunk}")
+
+
+if __name__ == "__main__":
+    print("Demonstrating the importance of overlap in text splitting:")
+    overlap_importance()        
