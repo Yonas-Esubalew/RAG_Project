@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% load static %}
+{% block content %}
+<h1>Menu Item</h1>
+<div class="menu-item">
+    <p>
+        <span class="menu-item">{{ menu_item.name }}</span>
+        <span class="menu-item">{{ menu_item.price }}</span>
+        <span class="menu-item">{{ menu_item.description }}</span>
+    </p>
+</div>
+{% endblock %}
