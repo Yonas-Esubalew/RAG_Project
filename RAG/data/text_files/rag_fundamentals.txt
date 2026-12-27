@@ -1,0 +1,15 @@
+This is the content of sample text file 2.
+    RAG (Retrieval-Augmented Generation) is a technique that combines retrieval-based methods with generative models to improve the quality of generated text. It involves retrieving relevant information from a knowledge base or external sources and using that information to guide the generation process. RAG can be used in various applications, such as question answering, dialogue systems, and content generation. By leveraging both retrieval and generation, RAG can produce more accurate and contextually relevant responses compared to traditional generative models alone.
+
+    key components of RAG include a retriever, which retrieves relevant documents or passages based on the input query, and a generator, which generates text based on the retrieved information. The retriever can be based on various techniques, such as dense retrieval using embeddings or sparse retrieval using traditional information retrieval methods. The generator can be a language model that is fine-tuned to generate text conditioned on the retrieved information.
+
+    list of RAG applications:
+    - Question answering systems
+    - Dialogue systems
+    - Content generation    
+
+
+    list of RAG techniques:
+    - Dense retrieval using embeddings
+    - Sparse retrieval using traditional information retrieval methods  
+    

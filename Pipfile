@@ -5,6 +5,11 @@ name = "pypi"
 
 [packages]
 django = "*"
+sentence-transformers = "*"
+chromadb = "*"
+numpy = "*"
+ipykernel = "*"
+scikit-learn = "*"
 
 [dev-packages]
 
