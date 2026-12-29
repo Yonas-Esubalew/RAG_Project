@@ -1,0 +1,5 @@
+pymongo
+langchain
+langchain_community
+pypdf
+langchain_google_genai

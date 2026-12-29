@@ -35,4 +35,5 @@ build-backend = "uv_build"
 [tool.uv.workspace]
 members = [
     "RAG",
+    "ragapp",
 ]

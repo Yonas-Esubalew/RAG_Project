@@ -15,6 +15,10 @@ langchain-community = "*"
 langchain-core = "*"
 pypdf = "*"
 docx2txt = "*"
+langchain-mongodb = "*"
+pymongo = "*"
+langchain-text-splitters = "*"
+python-dotenv = "*"
 
 [dev-packages]
 
