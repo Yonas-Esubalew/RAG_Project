@@ -19,6 +19,8 @@ langchain-mongodb = "*"
 pymongo = "*"
 langchain-text-splitters = "*"
 python-dotenv = "*"
+langchain = "*"
+langchain-groq = "*"
 
 [dev-packages]
 

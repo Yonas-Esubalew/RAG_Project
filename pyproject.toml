@@ -36,4 +36,5 @@ build-backend = "uv_build"
 members = [
     "RAG",
     "ragapp",
+    "langchain",
 ]
