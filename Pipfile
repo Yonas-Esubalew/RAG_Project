@@ -21,6 +21,9 @@ langchain-text-splitters = "*"
 python-dotenv = "*"
 langchain = "*"
 langchain-groq = "*"
+langchain-exa = "*"
+mcp = "*"
+langchain-mcp-adapters = "*"
 
 [dev-packages]
 
